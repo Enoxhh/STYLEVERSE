@@ -1,0 +1,120 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: black;
+}
+
+/* HEADER */
+.header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.header h1 {
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN CONTENT (ALL PAGES) */
+.main-content {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.main-content h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.main-content h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.main-content p {
+    max-width: 650px;
+    margin: 0 auto 30px auto;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* TABLE (COLLECTIONS PAGE) */
+table {
+    width: 70%;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+}
+
+th {
+    background-color: #f4f4f4;
+}
+
+/* FORM (CONTACT PAGE) */
+form {
+    max-width: 400px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #333;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f2f2f2;
+    margin-top: 40px;
+}
