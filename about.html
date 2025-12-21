@@ -1,16 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 
 <head>
-    <meta charset="UTF-8">
     <title>Styleverse | About</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header class="header">
+    <header>
         <h1>STYLEVERSE</h1>
+        <p>Fashion Beyond Trends</p>
+
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
@@ -19,16 +23,49 @@
         </nav>
     </header>
 
-    <main class="main-content">
-        <h2>Who We Are</h2>
-        <p>
-            Styleverse was created by Enosh as a student fashion project.
-            It focuses on minimal design, youth culture, and modern fashion ideas.
+    <section class="container about-box">
+
+        <h2>Personal Details Form</h2>
+
+        <form>
+
+            <label>Name</label><br>
+            <input type="text" class="form-control"><br>
+
+            <label>Email ID</label><br>
+            <input type="email" class="form-control"><br>
+
+            <label>Contact Number (This will be hidden)</label><br>
+            <input type="text" class="form-control"><br>
+
+            <label>Gender</label><br>
+            <input type="radio" name="gender"> Female<br>
+            <input type="radio" name="gender"> Male<br><br>
+
+            <label>Size Preference</label><br>
+            <input type="radio" name="size"> S<br>
+            <input type="radio" name="size"> M<br>
+            <input type="radio" name="size"> L<br><br>
+
+            <label>Type of Clothes</label><br>
+            <select class="form-control">
+                <option>Casual</option>
+                <option>Streetwear</option>
+                <option>Formal</option>
+            </select><br>
+
+            <input type="submit" value="Submit" class="btn btn-outline-dark">
+
+        </form>
+
+        <p class="note">
+            Thank you for exploring Styleverse — a fashion website created by Enosh.
         </p>
-    </main>
+
+    </section>
 
     <footer>
-        <p>Built with Creativity</p>
+        <p>© 2025 Styleverse</p>
     </footer>
 
 </body>
